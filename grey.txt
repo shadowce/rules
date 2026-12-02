@@ -6,6 +6,7 @@ DOMAIN-SUFFIX,plex.bz
 DOMAIN-SUFFIX,plex.tv
 DOMAIN-SUFFIX,qobuz.com
 DOMAIN-SUFFIX,dpdns.org
+DOMAIN,www.ic.com
 DOMAIN,u2.dmhy.org
 DOMAIN,pektino.com
 DOMAIN,dl.pikpak.io
