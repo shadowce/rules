@@ -9,6 +9,7 @@ DOMAIN-SUFFIX,dpdns.org
 DOMAIN-SUFFIX,re0.me
 DOMAIN-SUFFIX,pypi.org
 DOMAIN-SUFFIX,agentskills.io
+DOMAIN-SUFFIX,hermesagent.com
 DOMAIN,files.pythonhosted.org
 DOMAIN,www.ic.com
 DOMAIN,u2.dmhy.org
