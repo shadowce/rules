@@ -12,6 +12,7 @@ DOMAIN-SUFFIX,agentskills.io
 DOMAIN-SUFFIX,hermesagent.com
 DOMAIN-SUFFIX,clouddrive2.com
 DOMAIN,files.pythonhosted.org
+DOMAIN,api.telegram.org
 DOMAIN,www.ic.com
 DOMAIN,api-flowercloud.com
 DOMAIN,u2.dmhy.org
