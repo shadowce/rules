@@ -4,6 +4,7 @@ DOMAIN,jpopsuki.eu
 DOMAIN,www.stageabove.top
 DOMAIN,mua.xloli.cc
 DOMAIN,metadata-static.plex.tv
+DOMAIN-SUFFIX,guangyapan.com
 DOMAIN-SUFFIX,ourbits.club
 DOMAIN-SUFFIX,qingwapt.com
 DOMAIN-SUFFIX,qingwapt.org
